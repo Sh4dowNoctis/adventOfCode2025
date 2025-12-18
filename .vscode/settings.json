@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "fstream": "cpp",
+        "iostream": "cpp",
+        "bitset": "cpp",
+        "string_view": "cpp",
+        "array": "cpp",
+        "string": "cpp",
+        "deque": "cpp",
+        "unordered_map": "cpp",
+        "vector": "cpp",
+        "ostream": "cpp",
+        "cstdlib": "cpp",
+        "iosfwd": "cpp"
+    }
+}
